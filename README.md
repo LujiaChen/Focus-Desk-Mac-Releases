@@ -6,6 +6,8 @@ Focus Desk Swift (shown in the app as **Focus Desk**) puts a focus timer, a week
 
 **Latest release:** v1.6.0 &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; macOS 27.3 or later &nbsp;→&nbsp; [Download from Releases](https://github.com/LujiaChen/Focus-Desk-Releases/releases/latest)
 
+**On Windows?** Get [Focus Desk for Windows](https://github.com/LujiaChen/Focus-Desk-Windows-Releases). The two apps have their own version numbers.
+
 This repository distributes pre-built installers only. Focus Desk Swift is not open source.
 
 ---
