@@ -4,7 +4,7 @@
 
 Focus Desk Swift (shown in the app as **Focus Desk**) puts a focus timer, a weekly plan, a Kanban task board, calendar-aware reflections, and quick notes in one calm window. There is no sign-up, no subscription, and no server. Your tasks, notes, and focus history live on your device.
 
-**Latest release:** v1.6.0 &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; macOS 27.3 or later &nbsp;→&nbsp; [Download from Releases](https://github.com/LujiaChen/Focus-Desk-Releases/releases/latest)
+**Latest release:** v1.7.0 &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; macOS 27.3 or later &nbsp;→&nbsp; [Download from Releases](https://github.com/LujiaChen/Focus-Desk-Releases/releases/latest)
 
 **On Windows?** Get [Focus Desk for Windows](https://github.com/LujiaChen/Focus-Desk-Windows-Releases). The two apps have their own version numbers.
 
@@ -12,33 +12,21 @@ This repository distributes pre-built installers only. Focus Desk Swift is not o
 
 ---
 
-## 🆕 What's New in v1.6.0
+## 🆕 What's New in v1.7.0
 
-- **Catch a thought (`⇧⌘J`):** park a distraction during a focus round, then turn it into a task, add it to Quick Notes, or discard it.
-- **Close the day (`⇧⌘D`):** review what is still open and move it to tomorrow, set it aside, or drop it with Undo.
-- **Recently Deleted:** restore deleted tasks and intentions for up to 90 days.
-- **Honest estimates:** the task form shows how many rounds your finished tasks in that category really took.
-- **Welcome back:** after 5 minutes away during a focus round, choose whether to keep or remove that time.
-- **Data safety:** **Start fresh** and **Restore** now save correctly after a damaged desk file, and data written by a newer version is no longer dropped on save.
+- **Every round counts:** any focus round, however short, counts as focus time and as a session. There is a new 5-minute length for when starting is the hard part.
+- **Start from any app (`⌃⌥↩`):** start, pause, or continue without leaving what you're doing.
+- **Works for paper too:** your Mac stays awake while a focus round runs, so the bell rings on time even if you don't touch the keyboard.
+- **Back from a break:** when a break ends, the mini timer appears with your next task and a Start button, without interrupting your typing.
+- **A smarter task on the timer:** choose the next task during a break. Finished tasks leave the timer when their round ends.
+- **No more questions about time away:** the "Welcome back" question is gone. Every round keeps its full time, and Today's Activity lets you remove time away yourself.
+- **Open at login:** optionally open Focus Desk in the background when you log in. Off by default.
+
+> Totals can go up after updating, because rounds of 5 minutes or less now count as focus time, and rounds of 15 minutes or less count as sessions. Weeks already archived keep their saved figures.
 
 > Versions 1.5.2 and earlier discard parked thoughts if they save your desk.
 
 > Looking for earlier changes? See all past versions on the [Releases page](https://github.com/LujiaChen/Focus-Desk-Releases/releases).
-
----
-
-## 🔜 Coming in the Next Version
-
-These are finished but **not in v1.6.0**. The rest of this page describes v1.6.0.
-
-- **Every round counts:** any focus round, however short, counts as focus time and as a session. There is a 5-minute length for when starting is the hard part.
-- **Start from any app (`⌃⌥↩`):** start, pause, or continue without leaving what you're doing. No window opens. You can turn it off in Preferences.
-- **Works for paper too:** your Mac stays awake while a focus round runs, so the bell rings on time even if you don't touch the keyboard. The screen can still turn off, and closing the lid still puts the Mac to sleep.
-- **No more questions about time away:** every round keeps its full time, and the "Welcome back" question is gone. If your latest round had 5 minutes or more without input, Today's Activity shows how long and lets you remove it.
-- **Back from a break:** when a break ends, the mini timer appears with your next task and a Start button, without interrupting your typing. Ignore it and it goes away after 5 minutes. The next round starts only when you start it.
-- **Choose what's next during a break:** the task picker is no longer locked until the break ends.
-- **Finished tasks leave the timer:** the round you're in is still recorded under the task, and the next one starts fresh.
-- **Open at login:** optionally open Focus Desk in the background when you log in, so the shortcut is always ready. Off by default.
 
 ---
 
@@ -50,11 +38,15 @@ These are finished but **not in v1.6.0**. The rest of this page describes v1.6.0
 - **Breaks that start on their own.** When a focus round ends, the next break begins automatically: 5 minutes, or 10 minutes after a focus round longer than 30. Turn on **Auto long break** to get your long break after every 2 to 12 focus rounds instead.
 - **Session round dots.** Four dots on the timer card fill as your day's sessions add up, next to a running "sessions today" count.
 - **Room to adapt.** Pause and continue, end and reset a round, skip a break, or tap **+5m** to extend a focus round (up to 180 minutes per round).
-- **Task-aware rounds.** Link a round to a task, add an optional note for it, and see round progress (such as `1/3`) on the timer card.
+- **Task-aware rounds.** Link a round to a task, add an optional note for it, and see round progress (such as `1/3`) on the timer card. Choose the next task during a break. A finished task leaves the timer when its round ends.
 - **Gentle cues.** A soft three-tone completion bell when a round ends, plus an optional **1-minute wind-down cue** (a single soft note, on by default) with a "Wrapping up" indicator on the card. You can also turn on a quiet, silent notification banner at the end of each round.
 - **Menu bar quick controls.** While a round is running or paused, Focus Desk shows a macOS **Live Activity** in the menu bar with a live countdown. Click it for a popover with Pause/Continue, `+5m` extend (during focus), Skip (during breaks), End and reset, today's focus total, Open Focus Desk, and Quit. If Live Activities are switched off in macOS, the timer simply keeps running in the app.
 - **Desktop widget & Live Activity.** Small and Medium widgets show today's focus minutes and sessions, with a weekly bar chart on Medium, and let you start, pause, or continue a round (and skip a break on Medium). Controls carry session context to avoid stale-state toggles, and per-second refreshes cache daily and weekly stats.
 - **Floating Mini-Timer (`⇧⌘M`).** Pop out a compact `280pt` always-on-top mini timer window from the timer card or with `⇧⌘M` to keep your countdown, linked task, play/pause, reset, `+5m`, and skip break visible while the main window is hidden.
+- **Back from a break.** When a break ends, the mini timer appears with your next task and a Start button, without interrupting your typing. Ignore it and it goes away after 5 minutes. The next round starts only when you start it.
+- **Start from any app (`⌃⌥↩`).** Start, pause, or continue without leaving what you're doing. No window opens; the menu bar countdown shows that it worked, or the mini timer if Live Activities can't be shown. It needs no permission, and you can turn it off in Preferences.
+- **Works for paper too.** Your Mac stays awake while a focus round runs, so the bell rings on time even if you don't touch the keyboard. The screen can still turn off. Closing the lid still puts the Mac to sleep.
+- **Open at login.** Optionally open Focus Desk in the background when you log in, so the shortcut is always ready. Off by default.
 - **Keeps running in the background.** `⌘W` hides the window; the timer, bells, and soundscape continue until you quit with `⌘Q`.
 
 ### Offline Ambient Soundscapes
@@ -87,7 +79,7 @@ These are finished but **not in v1.6.0**. The rest of this page describes v1.6.0
 
 - **Catch a thought (`⇧⌘J`).** While a focus round is running or paused, park a distraction without leaving the timer. Between rounds, turn it into a task, add it to Quick Notes, or discard it.
 - **Close the day (`⇧⌘D`).** Go through what you started, planned for today, or had due: move each item to tomorrow, set it aside, or drop it. Before 04:00 it closes the previous day.
-- **Welcome back.** If you're away for 5 minutes or more during a focus round, choose afterwards whether to keep that time. Video and calls count as being there, nothing is removed unless you say so, and you can turn this off in Preferences.
+- **Time away, your call.** Every round keeps its full time. If your latest round had 5 minutes or more without keyboard or mouse input, Today's Activity shows how long, with a **Remove** button and Undo. Video and calls count as being there.
 - **Honest estimates.** Once you've finished five tasks in a category, the task form shows how many rounds they typically took.
 - **Recently Deleted.** Bring back deleted tasks and intentions for up to 90 days.
 
@@ -102,7 +94,7 @@ These are finished but **not in v1.6.0**. The rest of this page describes v1.6.0
 
 Off by default. Turn it on under Preferences → Calendar. The two options are independent:
 
-- **Log completed focus to a dedicated `Focus Desk` calendar.** Each valid focus round becomes an event named after its task, with category, outcome, focused minutes, pauses excluded, and your round note. Choose **All valid rounds (>5 min)** or **Completed rounds only**. Rounds of 5 minutes or less are never written. Deleting a focus record removes its event, and editing a note updates it.
+- **Log completed focus to a dedicated `Focus Desk` calendar.** Each focus round becomes an event named after its task, with category, outcome, focused minutes, pauses excluded, and your round note. Choose **All rounds** or **Completed rounds only**. Deleting a focus record removes its event, and editing a note updates it.
 - **Read upcoming schedule cues.** Pick which calendars to read (the Focus Desk calendar is excluded). The timer card then shows a minute-by-minute cue such as `Now:`, `Next:`, or `Free for the rest of the day`. Click it to see today's remaining events and open windows. A collapsible day schedule also appears in Today's Activity.
 
 ### Weekly History & Analytics
@@ -111,7 +103,7 @@ Off by default. Turn it on under Preferences → Calendar. The two options are i
 - **Focus rhythm chart.** See your focus minutes by time of day: Night, Morning, Afternoon, and Evening.
 - **Category balance.** Compare the past 7 days against the prior 7 days (or any archived week against the week before), per category, including your custom ones.
 - **Week picker and archive.** Jump between This week, Last week, 2 weeks ago, and older archived weeks. Each shows completed items, focused minutes, and session count, with carry-forward and **Copy Markdown** for any week.
-- **Today's Activity.** Click a stat card on the Overview (`⇧⌘A`) to explore any day of the current week across **Time**, **Tasks**, and **Sessions**. Time counts rounds over 5 minutes; sessions are rounds over 15 minutes; pauses are always excluded.
+- **Today's Activity.** Click a stat card on the Overview (`⇧⌘A`) to explore any day of the current week across **Time**, **Tasks**, and **Sessions**. Every focus round counts, however short; pauses are always excluded.
 - **Editable session notes.** Add or edit a note ("What did you work on?") on any focus record, or delete a record with Undo.
 
 ### Quick Notes
@@ -133,6 +125,7 @@ Off by default. Turn it on under Preferences → Calendar. The two options are i
 
 | Action | Shortcut |
 | --- | --- |
+| Start / pause timer, **from any app** | `⌃⌥↩` |
 | Start / pause timer | `⌘↩` |
 | Skip break | `⌘K` |
 | End and reset round | `⌘R` |
@@ -163,7 +156,7 @@ Off by default. Turn it on under Preferences → Calendar. The two options are i
 
 **Install**
 
-1. Open the [Releases page](https://github.com/LujiaChen/Focus-Desk-Releases/releases) and download **`Focus-Desk-Swift-1.6.0.dmg`** from the latest release's Assets.
+1. Open the [Releases page](https://github.com/LujiaChen/Focus-Desk-Releases/releases) and download **`Focus-Desk-Swift-1.7.0.dmg`** from the latest release's Assets.
 2. Open the downloaded `.dmg`.
 3. Drag **Focus Desk Swift.app** into the **Applications** folder.
 4. Eject the disk image, then follow the First Launch Guide below the first time you open the app.
@@ -211,4 +204,4 @@ Your work is yours.
 - **Permissions only when you ask.** Calendar access and notifications are requested only when you turn those features on in Preferences.
 - **One thing to know about Calendar.** If you turn on calendar logging, events are written to a `Focus Desk` calendar in Apple Calendar. Focus Desk creates it in an online calendar account such as iCloud when you have one, so Apple Calendar may sync it like any other calendar in that account. That sync is handled by Apple, not by Focus Desk. Leave the option off (the default) to keep even that on this Mac.
 
-**Feedback.** Found a bug or have an idea? Please [open an issue](https://github.com/LujiaChen/Focus-Desk-Releases/issues). It helps to include your macOS version, the app version (1.6.0), and what you were doing. Please leave out any personal data.
+**Feedback.** Found a bug or have an idea? Please [open an issue](https://github.com/LujiaChen/Focus-Desk-Releases/issues). It helps to include your macOS version, the app version (1.7.0), and what you were doing. Please leave out any personal data.
