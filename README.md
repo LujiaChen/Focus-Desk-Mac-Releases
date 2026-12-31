@@ -27,6 +27,21 @@ This repository distributes pre-built installers only. Focus Desk Swift is not o
 
 ---
 
+## 🔜 Coming in the Next Version
+
+These are finished but **not in v1.6.0**. The rest of this page describes v1.6.0.
+
+- **Every round counts:** any focus round, however short, counts as focus time and as a session. There is a 5-minute length for when starting is the hard part.
+- **Start from any app (`⌃⌥↩`):** start, pause, or continue without leaving what you're doing. No window opens. You can turn it off in Preferences.
+- **Works for paper too:** your Mac stays awake while a focus round runs, so the bell rings on time even if you don't touch the keyboard. The screen can still turn off, and closing the lid still puts the Mac to sleep.
+- **No more questions about time away:** every round keeps its full time, and the "Welcome back" question is gone. If your latest round had 5 minutes or more without input, Today's Activity shows how long and lets you remove it.
+- **Back from a break:** when a break ends, the mini timer appears with your next task and a Start button, without interrupting your typing. Ignore it and it goes away after 5 minutes. The next round starts only when you start it.
+- **Choose what's next during a break:** the task picker is no longer locked until the break ends.
+- **Finished tasks leave the timer:** the round you're in is still recorded under the task, and the next one starts fresh.
+- **Open at login:** optionally open Focus Desk in the background when you log in, so the shortcut is always ready. Off by default.
+
+---
+
 ## ✨ Key Features
 
 ### Focus Timer
